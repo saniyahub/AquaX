@@ -1,0 +1,69 @@
+{
+   "nrwCalculation": [
+    {
+      "zone": "Zone A",
+      "supplied": 1200,
+      "billed": 950,
+      "loss": 250,
+      "lossPercentage": 20.8,
+      "revenueImpact": 875
+    },
+    {
+      "zone": "Zone B", 
+      "supplied": 800,
+      "billed": 720,
+      "loss": 80,
+      "lossPercentage": 10.0,
+      "revenueImpact": 280
+    },
+    {
+      "zone": "Zone C",
+      "supplied": 1500,
+      "billed": 1050,
+      "loss": 450,
+      "lossPercentage": 30.0,
+      "revenueImpact": 1575
+    }
+  ],
+  "householdUsage": [
+    {
+      "household": "Sharma Family",
+      "dailyUsage": 450,
+      "monthlyLimit": 12000,
+      "category": "overconsumption",
+      "alertLevel": "high"
+    },
+    {
+      "household": "Patel Home",
+      "dailyUsage": 320,
+      "monthlyLimit": 12000,
+      "category": "optimal",
+      "alertLevel": "none"
+    }
+  ],
+  "leakDetection": [
+    {
+      "timestamp": "2024-01-15T02:15:00Z",
+      "location": "Sector 7 Pipeline",
+      "flowRate": 150,
+      "normalFlowRate": 20,
+      "anomalyType": "off-hour-usage",
+      "severity": "high"
+    },
+    {
+      "timestamp": "2024-01-15T01:45:00Z", 
+      "location": "Zone C Block 4",
+      "flowRate": 200,
+      "normalFlowRate": 5,
+      "anomalyType": "unauthorized-connection",
+      "severity": "critical"
+    }
+  ],
+  "savingsMeter": {
+    "totalSaved": 5000,
+    "equivalentHomes": 20,
+    "costSaving": 17500,
+    "environmentalImpact": "2.5 tons CO2 equivalent"
+  }
+}
+ 
